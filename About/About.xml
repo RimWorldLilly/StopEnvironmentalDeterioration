@@ -18,5 +18,13 @@
     <li>Ludeon.RimWorld</li>
     <li>brrainz.harmony</li>
   </loadAfter>
-  <description>Completely disables environment-caused deterioration. Outdoor, unroofed and weather-related deterioration is stopped. Combat and other direct damage are unaffected.</description>
-<modVersion>1.0.14</modVersion></ModMetaData>
+  <description>환경에 노출된 건물과 물체에 주기적으로 적용되는 환경 열화를 중지합니다. Harmony 패치로 RimWorld의 SteadyEnvironmentEffects.TryDoDeteriorate 실행을 건너뛰어 해당 환경 열화 처리를 비활성화합니다.
+전투나 Thing.TakeDamage 등을 이용한 직접 피해는 차단하지 않습니다. 환경 열화만 변경하며, 별도 설정 없이 자동 적용됩니다.
+
+Stops periodic deterioration caused by environmental exposure. A Harmony Prefix skips RimWorld's SteadyEnvironmentEffects.TryDoDeteriorate routine.
+Combat and other direct damage (including damage applied through Thing.TakeDamage) are not disabled. No configuration is required.
+
+More details: https://github.com/RimWorldLilly/StopEnvironmentalDeterioration#readme
+Source code: https://github.com/RimWorldLilly/StopEnvironmentalDeterioration</description>
+  <modVersion>1.0.15</modVersion>
+</ModMetaData>
