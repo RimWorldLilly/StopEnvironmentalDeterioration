@@ -1,9 +1,10 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <name>Stop Environmental Deterioration</name>
   <author>Lilly</author>
   <packageId>Lilly.StopEnvironmentalDeterioration</packageId>
   <url>https://github.com/RimWorldLilly/StopEnvironmentalDeterioration</url>
+  <modIconPath>Lilly_64</modIconPath>
   <supportedVersions><li>1.7</li></supportedVersions>
   <modDependencies>
     <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl><downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl></li>
@@ -30,5 +31,5 @@ A Harmony Prefix skips the target method, preventing the vanilla environmental-d
 The patch is limited to this environmental routine. It does not globally block combat damage, explosions, fire, or other systems that apply damage through Thing.TakeDamage. If the target type or method cannot be resolved, the mod logs an error and does not apply the patch. Harmony is required.
 
 More details &amp; source code: https://github.com/RimWorldLilly/StopEnvironmentalDeterioration#readme</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.0.17</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.18</modVersion>
 </ModMetaData>
